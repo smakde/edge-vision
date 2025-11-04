@@ -1,0 +1,5 @@
+opencv-python
+numpy
+streamlit
+# Optional: install for your platform only if needed
+# tflite-runtime
