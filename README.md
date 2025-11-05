@@ -1,4 +1,5 @@
-# Edge Vision + Math Engine (Quickstart Bundle)
+## Edge Vision Mathifyer
+## Edge Vision + Math Engine (Quickstart Bundle)
 
 This bundle contains two self-contained projects:
 
