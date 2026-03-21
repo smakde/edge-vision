@@ -22,6 +22,10 @@ pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
 
+### Screenshot
+
+![Math Engine UI](docs/screenshot_math_engine.png)
+
 ### Supported expressions
 
 | Type | Example |
@@ -59,6 +63,10 @@ cd edge-vision
 pip install -r requirements.txt
 streamlit run apps/streamlit_app.py
 ```
+
+### Screenshot
+
+![Edge Vision UI](docs/screenshot_edge_vision.png)
 
 Add your own video at `edge-vision/data/sample.mp4` or use the included sample.
 
